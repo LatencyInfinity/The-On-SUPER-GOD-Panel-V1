@@ -1,0 +1,25 @@
+-- SCRIPT 1
+task.spawn(function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/LatencyInfinity/On-SUPER-GOD-Panel-3/refs/heads/main/e"))()
+end)
+
+task.wait(0.01)
+
+-- SCRIPT 2
+task.spawn(function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/LatencyInfinity/Bwomp/refs/heads/main/e"))()
+end)
+
+task.wait(0.05)
+
+-- SCRIPT 3
+task.spawn(function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/LatencyInfinity/On-SUPER-GOD-Panel-1/refs/heads/main/q"))()
+end)
+
+task.wait(0.1)
+
+-- SCRIPT 4
+task.spawn(function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/LatencyInfinity/On-SUPER-GOD-Panel-2/refs/heads/main/w"))()
+end)
